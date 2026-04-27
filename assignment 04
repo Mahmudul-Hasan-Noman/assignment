@@ -1,0 +1,98 @@
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: HomePage(),
+    );
+  }
+}
+
+class HomePage extends StatelessWidget {
+  const HomePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.grey[300],
+      appBar: AppBar(
+        backgroundColor: Color(0xFF1ED6A3),
+        leading: Icon(Icons.arrow_back, color: Colors.black),
+        centerTitle: true,
+        title: Text(
+          "4th April 2026",
+          style: TextStyle(color: Colors.black),
+        ),
+        elevation: 0,
+      ),
+      body: Column(
+        children: [
+          Row(
+            children: [
+              Expanded(
+                flex: 3,
+                child: Container(
+                  height: 60,
+                  color: Colors.red,
+                  alignment: Alignment.center,
+                  child: Text("22CSE001"),
+                ),
+              ),
+              Expanded(
+                flex: 1,
+                child: Container(
+                  height: 60,
+                  color: Colors.green,
+                  alignment: Alignment.center,
+                  child: Text("A+"),
+                ),
+              ),
+              Expanded(
+                flex: 2,
+                child: Container(
+                  height: 60,
+                  color: Colors.blue,
+                  alignment: Alignment.center,
+                  child: Text("Barishal"),
+                ),
+              ),
+            ],
+          ),
+          Expanded(
+            child: Center(
+              child: Container(
+                width: 220,
+                height: 100,
+                decoration: BoxDecoration(
+                  color: Colors.orange,
+                  borderRadius: BorderRadius.only(
+                    topLeft: Radius.circular(25),
+                    bottomRight: Radius.circular(25),
+                  ),
+                ),
+                alignment: Alignment.center,
+                child: Text(
+                  "110-001-22",
+                  style: TextStyle(fontSize: 16),
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {},
+        backgroundColor: Colors.pink,
+        child: Text("Noman"),
+      ),
+    );
+  }
+}
